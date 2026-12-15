@@ -16,6 +16,13 @@ jobs:
       - uses: actions/setup-dotnet@v4
         with:
           dotnet-version: 10.0.x
+      - name: Download Dalamud
+        shell: pwsh
+        run: |
+          $dir = "$env:RUNNER_TEMP\dalamud"
+          Invoke-WebRequest https://goatcorp.github.io/dalamud-distrib/latest.zip -OutFile "$env:RUNNER_TEMP\dalamud.zip"
+          Expand-Archive "$env:RUNNER_TEMP\dalamud.zip" $dir
+          "DALAMUD_HOME=$dir" | Out-File -Append -Encoding utf8 $env:GITHUB_ENV
       - name: Build plugins
         shell: pwsh
         run: |
