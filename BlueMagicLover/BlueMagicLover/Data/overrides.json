@@ -1,0 +1,18 @@
+{
+  // キーは青魔導書の番号。enemyNames は、元データの敵名が空・誤りの場合の追加指定（英語）
+  // 5: ドリルキャノン。敵はHP50%以下でしか使わない
+  "5": { "holdAtHpPercent": 50 },
+  // 8: ファイナルスピア / 21: 自爆。使った敵は自滅する
+  "8": { "selfDestructs": true },
+  "21": { "selfDestructs": true },
+  "55": { "enemyNames": [ "the Everliving Bibliotaph" ] },
+  "70": { "enemyNames": [ "Sabotender Guardia" ] },
+  "90": { "enemyNames": [ "Ivon Coeurlfist" ] },
+  "113": { "enemyNames": [ "the Ruby Weapon" ] },
+  "114": { "enemyNames": [ "Titania" ] },
+  "115": { "enemyNames": [ "Eden Prime" ] },
+  "118": { "enemyNames": [ "Innocence" ] },
+  "119": { "enemyNames": [ "Eden's Promise", "Oracle of Darkness" ] },
+  "120": { "enemyNames": [ "Aenc Thon, Lord of the Lingering Gaze", "Aenc Thon, Lord of the Lengthsome Gait" ] },
+  "124": { "enemyNames": [ "Titania" ] }
+}

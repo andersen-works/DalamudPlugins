@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <IsPackable>false</IsPackable>
+    <Platforms>x64</Platforms>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.14.1" />
+    <PackageReference Include="xunit" Version="2.9.3" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="3.1.4" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- Dalamud に依存しないファイルだけを取り込む -->
+    <Compile Include="..\BlueMagicLover\Data\SpellData.cs" Link="Linked\SpellData.cs" />
+    <Compile Include="..\BlueMagicLover\Data\Overrides.cs" Link="Linked\Overrides.cs" />
+    <Compile Include="..\BlueMagicLover\Data\MapMath.cs" Link="Linked\MapMath.cs" />
+    <Compile Include="..\BlueMagicLover\Combat\LearnTracker.cs" Link="Linked\LearnTracker.cs" />
+    <None Include="..\BlueMagicLover\Data\overrides.json" Link="overrides.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

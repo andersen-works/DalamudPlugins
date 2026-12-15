@@ -1,0 +1,8 @@
+{
+  "Author": "Andersen",
+  "Name": "GetMount",
+  "Punchline": "未所持マウントの一覧と取得の周回アシスト",
+  "Description": "未所持マウントの入手方法と必要通貨の進捗を表示し、AutoDuty などの導入済みプラグインで周回します。",
+  "ApplicableVersion": "any",
+  "Tags": ["mount", "farm"]
+}

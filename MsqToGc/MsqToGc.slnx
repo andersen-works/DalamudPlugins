@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/MsqToGc.Coordinator/MsqToGc.Coordinator.csproj" />
+    <Project Path="src/MsqToGc.MockClient/MsqToGc.MockClient.csproj" />
+    <Project Path="src/MsqToGc.Plugin/MsqToGc.Plugin.csproj">
+      <Platform Project="x64" />
+    </Project>
+    <Project Path="src/MsqToGc.Shared/MsqToGc.Shared.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/MsqToGc.Tests/MsqToGc.Tests.csproj" />
+  </Folder>
+</Solution>

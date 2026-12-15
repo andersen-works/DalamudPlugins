@@ -1,0 +1,5 @@
+refs/
+bin/
+obj/
+.vs/
+*.user

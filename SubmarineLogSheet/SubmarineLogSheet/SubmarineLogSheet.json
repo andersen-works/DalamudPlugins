@@ -1,0 +1,8 @@
+{
+  "Author": "Andersen",
+  "Name": "Submarine Log Sheet",
+  "Punchline": "潜水艦の取得ログをGoogleスプレッドシートへ自動送信",
+  "Description": "SubmarineTrackerが記録した潜水艦の取得ログと各艦の状態を、決まった間隔でGoogleスプレッドシート（Apps Script Webアプリ）へ送ります。/sublog で設定を開きます。",
+  "Tags": ["submarine", "spreadsheet"],
+  "RepoUrl": ""
+}
