@@ -6,6 +6,7 @@
 |---|---|
 | BlueMagicLover | 青魔導書コンプリート支援 |
 | GetMount | 未所持マウントの取得アシスト |
+| HousingScout | ハウスの空き区画と抽選の入札数を集める（送信なし） |
 | MsqToGc | MSQ をグランドカンパニー入隊まで進める |
 | RoadtoMagicCard | トリプルトライアド収集支援 |
 | SubmarineLogSheet | 潜水艦ログをスプレッドシートへ送信 |
