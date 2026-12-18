@@ -83,10 +83,10 @@
     "Description": "住宅街の区画一覧から空き区画を記録し、空き区画の看板を自動で巡回して入札数を集めます。外部サーバーへは何も送信しません。/hscout でウィンドウを開きます。",
     "Tags": ["housing", "lottery", "automation"],
     "DalamudApiLevel": 15,
-    "RepoUrl": "https://github.com/andersen-works/DalamudPlugins",
+    "RepoUrl": "https://github.com/andersen-works/HousingScout",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/andersen-works/DalamudPlugins/releases/latest/download/HousingScout.zip",
-    "DownloadLinkUpdate": "https://github.com/andersen-works/DalamudPlugins/releases/latest/download/HousingScout.zip"
+    "DownloadLinkInstall": "https://github.com/andersen-works/HousingScout/releases/latest/download/HousingScout.zip",
+    "DownloadLinkUpdate": "https://github.com/andersen-works/HousingScout/releases/latest/download/HousingScout.zip"
   }
 ]
