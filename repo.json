@@ -8,11 +8,11 @@
     "Description": "未習得の青魔法の一覧と、ラーニングの自動化。",
     "Tags": ["blue mage", "blu", "spellbook", "automation"],
     "DalamudApiLevel": 15,
-    "RepoUrl": "https://github.com/andersen-works/DalamudPlugins",
+    "RepoUrl": "https://github.com/andersen-works/BlueMagicLover",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/andersen-works/DalamudPlugins/releases/latest/download/BlueMagicLover.zip",
-    "DownloadLinkUpdate": "https://github.com/andersen-works/DalamudPlugins/releases/latest/download/BlueMagicLover.zip"
+    "DownloadLinkInstall": "https://github.com/andersen-works/BlueMagicLover/releases/latest/download/BlueMagicLover.zip",
+    "DownloadLinkUpdate": "https://github.com/andersen-works/BlueMagicLover/releases/latest/download/BlueMagicLover.zip"
   },
   {
     "Author": "Andersen",
@@ -23,11 +23,11 @@
     "Description": "未所持マウントの入手方法と必要通貨の進捗を表示し、AutoDuty などの導入済みプラグインで周回します。",
     "Tags": ["mount", "farm"],
     "DalamudApiLevel": 15,
-    "RepoUrl": "https://github.com/andersen-works/DalamudPlugins",
+    "RepoUrl": "https://github.com/andersen-works/GetMount",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/andersen-works/DalamudPlugins/releases/latest/download/GetMount.zip",
-    "DownloadLinkUpdate": "https://github.com/andersen-works/DalamudPlugins/releases/latest/download/GetMount.zip"
+    "DownloadLinkInstall": "https://github.com/andersen-works/GetMount/releases/latest/download/GetMount.zip",
+    "DownloadLinkUpdate": "https://github.com/andersen-works/GetMount/releases/latest/download/GetMount.zip"
   },
   {
     "Author": "Andersen",
@@ -38,11 +38,11 @@
     "Description": "Questionable を使ってメインクエストを進め、目標クエストの完了で停止します。司令塔アプリに状況を報告します。",
     "Tags": ["msq", "grand company", "automation"],
     "DalamudApiLevel": 15,
-    "RepoUrl": "https://github.com/andersen-works/DalamudPlugins",
+    "RepoUrl": "https://github.com/andersen-works/MsqToGc",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/andersen-works/DalamudPlugins/releases/latest/download/MsqToGc.zip",
-    "DownloadLinkUpdate": "https://github.com/andersen-works/DalamudPlugins/releases/latest/download/MsqToGc.zip"
+    "DownloadLinkInstall": "https://github.com/andersen-works/MsqToGc/releases/latest/download/MsqToGc.zip",
+    "DownloadLinkUpdate": "https://github.com/andersen-works/MsqToGc/releases/latest/download/MsqToGc.zip"
   },
   {
     "Author": "Andersen",
@@ -53,11 +53,11 @@
     "Description": "トリプルトライアドNo.1～312の進捗表示と、収集作業の自動化。",
     "Tags": ["triple triad", "mount", "automation"],
     "DalamudApiLevel": 15,
-    "RepoUrl": "https://github.com/andersen-works/DalamudPlugins",
+    "RepoUrl": "https://github.com/andersen-works/RoadtoMagicCard",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/andersen-works/DalamudPlugins/releases/latest/download/RoadtoMagicCard.zip",
-    "DownloadLinkUpdate": "https://github.com/andersen-works/DalamudPlugins/releases/latest/download/RoadtoMagicCard.zip"
+    "DownloadLinkInstall": "https://github.com/andersen-works/RoadtoMagicCard/releases/latest/download/RoadtoMagicCard.zip",
+    "DownloadLinkUpdate": "https://github.com/andersen-works/RoadtoMagicCard/releases/latest/download/RoadtoMagicCard.zip"
   },
   {
     "Author": "Andersen",
@@ -68,11 +68,11 @@
     "Description": "SubmarineTrackerが記録した潜水艦の取得ログと各艦の状態を、決まった間隔でGoogleスプレッドシート（Apps Script Webアプリ）へ送ります。/sublog で設定を開きます。",
     "Tags": ["submarine", "spreadsheet"],
     "DalamudApiLevel": 15,
-    "RepoUrl": "https://github.com/andersen-works/DalamudPlugins",
+    "RepoUrl": "https://github.com/andersen-works/SubmarineLogSheet",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/andersen-works/DalamudPlugins/releases/latest/download/SubmarineLogSheet.zip",
-    "DownloadLinkUpdate": "https://github.com/andersen-works/DalamudPlugins/releases/latest/download/SubmarineLogSheet.zip"
+    "DownloadLinkInstall": "https://github.com/andersen-works/SubmarineLogSheet/releases/latest/download/SubmarineLogSheet.zip",
+    "DownloadLinkUpdate": "https://github.com/andersen-works/SubmarineLogSheet/releases/latest/download/SubmarineLogSheet.zip"
   },
   {
     "Author": "Andersen",
