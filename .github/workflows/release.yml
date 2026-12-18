@@ -29,6 +29,7 @@ jobs:
           $projects = @(
             "BlueMagicLover/BlueMagicLover/BlueMagicLover.csproj",
             "GetMount/GetMount/GetMount.csproj",
+            "HousingScout/HousingScout/HousingScout.csproj",
             "MsqToGc/src/MsqToGc.Plugin/MsqToGc.Plugin.csproj",
             "RoadtoMagicCard/RoadtoMagicCard/RoadtoMagicCard.csproj",
             "SubmarineLogSheet/SubmarineLogSheet/SubmarineLogSheet.csproj"

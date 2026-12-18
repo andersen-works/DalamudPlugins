@@ -73,5 +73,20 @@
     "IsTestingExclusive": false,
     "DownloadLinkInstall": "https://github.com/andersen-works/DalamudPlugins/releases/latest/download/SubmarineLogSheet.zip",
     "DownloadLinkUpdate": "https://github.com/andersen-works/DalamudPlugins/releases/latest/download/SubmarineLogSheet.zip"
+  },
+  {
+    "Author": "Andersen",
+    "Name": "Housing Scout",
+    "InternalName": "HousingScout",
+    "AssemblyVersion": "0.1.0.0",
+    "Punchline": "ハウスの空き区画と抽選の入札数を集めて一覧にします。",
+    "Description": "住宅街の区画一覧から空き区画を記録し、空き区画の看板を自動で巡回して入札数を集めます。外部サーバーへは何も送信しません。/hscout でウィンドウを開きます。",
+    "Tags": ["housing", "lottery", "automation"],
+    "DalamudApiLevel": 15,
+    "RepoUrl": "https://github.com/andersen-works/DalamudPlugins",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkInstall": "https://github.com/andersen-works/DalamudPlugins/releases/latest/download/HousingScout.zip",
+    "DownloadLinkUpdate": "https://github.com/andersen-works/DalamudPlugins/releases/latest/download/HousingScout.zip"
   }
 ]
