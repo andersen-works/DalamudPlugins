@@ -78,7 +78,7 @@
     "Author": "Andersen",
     "Name": "Housing Scout",
     "InternalName": "HousingScout",
-    "AssemblyVersion": "1.2.1.0",
+    "AssemblyVersion": "1.3.0.0",
     "Punchline": "ハウスの空き区画と抽選の入札数を集めて一覧にします。",
     "Description": "住宅街の区画一覧から空き区画を記録し、空き区画の看板を自動で巡回して入札数を集めます。外部サーバーへは何も送信しません。/hscout でウィンドウを開きます。",
     "Tags": ["housing", "lottery", "automation"],
